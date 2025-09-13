@@ -1,0 +1,128 @@
+{
+  "dashboard": {
+    "categories": [
+      {
+        "id": "cspm-executive-dashboard",
+        "name": "CSPM Executive Dashboard",
+        "widgets": [
+          {
+            "id": "cloud-accounts",
+            "name": "Cloud Accounts",
+            "text": "Connected (2), Not Connected (2)",
+            "type": "donut"
+          },
+          {
+            "id": "cloud-account-risk",
+            "name": "Cloud Account Risk Assessment",
+            "text": "9659 Total Risks - Failed (1689), Warning (681), Not Available (36), Passed (7253)",
+            "type": "donut"
+          }
+        ]
+      },
+      {
+        "id": "cwpp-dashboard",
+        "name": "CWPP Dashboard",
+        "widgets": [
+          {
+            "id": "namespace-alerts",
+            "name": "Top 5 Namespace Specific Alerts",
+            "text": "No graph data available!",
+            "type": "alert"
+          },
+          {
+            "id": "workload-alerts",
+            "name": "Workload Alerts",
+            "text": "No graph data available!",
+            "type": "alert"
+          }
+        ]
+      },
+      {
+        "id": "registry-scan",
+        "name": "Registry Scan",
+        "widgets": [
+          {
+            "id": "image-risk",
+            "name": "Image Risk Assessment",
+            "text": "159 Total Vulnerabilities - Critical (9), High (150)",
+            "type": "bar"
+          },
+          {
+            "id": "image-security",
+            "name": "Image Security Issues",
+            "text": "4 Total Images - Critical (2), High (2)",
+            "type": "bar"
+          }
+        ]
+      }
+    ]
+  },
+  "availableWidgets": [
+    {
+      "id": "cloud-accounts",
+      "name": "Cloud Accounts",
+      "text": "Monitor your cloud account connections and status",
+      "type": "donut"
+    },
+    {
+      "id": "cloud-account-risk",
+      "name": "Cloud Account Risk Assessment",
+      "text": "Comprehensive risk analysis across all cloud accounts",
+      "type": "donut"
+    },
+    {
+      "id": "namespace-alerts",
+      "name": "Top 5 Namespace Specific Alerts",
+      "text": "Critical alerts from your top 5 namespaces",
+      "type": "alert"
+    },
+    {
+      "id": "workload-alerts",
+      "name": "Workload Alerts",
+      "text": "Real-time workload security alerts and notifications",
+      "type": "alert"
+    },
+    {
+      "id": "image-risk",
+      "name": "Image Risk Assessment",
+      "text": "Vulnerability assessment for container images",
+      "type": "bar"
+    },
+    {
+      "id": "image-security",
+      "name": "Image Security Issues",
+      "text": "Security issues detected in container images",
+      "type": "bar"
+    },
+    {
+      "id": "compliance-score",
+      "name": "Compliance Score",
+      "text": "Overall compliance score across all resources",
+      "type": "stats"
+    },
+    {
+      "id": "threat-detection",
+      "name": "Threat Detection",
+      "text": "Active threats detected in your environment",
+      "type": "stats"
+    },
+    {
+      "id": "policy-violations",
+      "name": "Policy Violations",
+      "text": "Recent policy violations and recommendations",
+      "type": "list"
+    },
+    {
+      "id": "security-events",
+      "name": "Security Events",
+      "text": "Latest security events and incident reports",
+      "type": "list"
+    },
+    {
+      "id": "languages",
+      "name": "Languages",
+      "text": "Code composition by programming language",
+      "type": "languages"
+    }
+  ]
+}
